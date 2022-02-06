@@ -3,7 +3,7 @@ To load the library do:
 
 LOBBY = require "LÖBBY"
 ```
-To finish setting up setup your sock.lua server/client
+To finish setting up, setup your sock.lua server/client
 ```lua
 sock = require "sock" --Not included in LÖBBY library
 
