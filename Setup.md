@@ -1,4 +1,4 @@
-To load the library/module do:
+To load the library do:
 ```lua
 
 LOBBY = require "LÖBBY"
