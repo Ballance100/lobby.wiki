@@ -14,3 +14,5 @@ There are two types: "reliable" and "unsequenced"
 # Creating Replicated Variables Classes
 
 ## Adding new variables
+
+## Removing Variables
