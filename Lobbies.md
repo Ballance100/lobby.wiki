@@ -1,7 +1,7 @@
 To create a lobby on the server do:
 ```lua
 LOBBY = require("LÖBBY")
-
+LOBBY(sock_Server)
 lobby_name = LOBBY:createLobby(gamestate,clientList,configs) --Configs is a table
 ```
 Configs include:
